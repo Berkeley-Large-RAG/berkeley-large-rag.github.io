@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>404</title>
+  <script>
+    (function () {
+      var base = "/RAG-DS-Serve/";
+      var dest = "https://startrail-org.github.io/RAG-DS-Serve/";
+      var path = window.location.pathname;
+      if (path.indexOf(base) === 0) {
+        var sub = path.slice(base.length);
+        window.location.replace(dest + sub + window.location.search + window.location.hash);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>404 — page not found.</p>
+</body>
+</html>
